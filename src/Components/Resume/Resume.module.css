@@ -1,0 +1,10 @@
+.mainSec{
+    /* border: 2px solid red; */
+    /* height:80vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    gap: 50px;
+    flex-direction: column;
+}

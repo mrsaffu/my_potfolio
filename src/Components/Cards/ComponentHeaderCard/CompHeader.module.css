@@ -1,0 +1,26 @@
+.mainSec {
+  /* border: 2px solid red; */
+  width: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-direction: column;
+}
+.mainSec > p {
+  font-family: "Poppins", "Montserrat", sans-serif;
+  font-weight: 400; /* Medium weight */
+  font-size: 16px; /* Adjust size */
+  color:#ff014f;/* Pinkish-red for "7+ YEARS OF EXPERIENCE" */
+  text-transform: uppercase;
+  letter-spacing: 1px; /* Spacing for a clean look */
+}
+.mainSec > h1 {
+  font-family: "Poppins", "Montserrat", sans-serif;
+  font-weight: 700;
+
+  font-size: 58px; /* Adjust as needed */
+  color: #c4cfde;
+  letter-spacing: 1px; /* Spacing for a clean look */
+
+}

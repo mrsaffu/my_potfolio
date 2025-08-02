@@ -1,0 +1,49 @@
+.mainSec {
+  /* border: 2px solid white; */
+  /* height: 500px; */
+  width: 350px;
+  background-color: #252734;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px,
+    rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+  gap: 40px;
+  padding: 55px;
+  transition:  0.8s ease-in-out;
+}
+.mainSec:hover {
+  background-image: url(../../../assets//menu-hover-shape.webp);
+
+  background-size: 400px; /* Increase size to 120% */
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.mainSec img {
+  height: 50px;
+  width: 50px;
+}
+.cHead {
+  font-size: 30px;
+  font-family: Poppins, sans-serif;
+}
+
+.mainSec > ul {
+  /* border: 2px solid red; */
+  list-style: none;
+  font-family: Poppins, sans-serif;
+  font-size: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: #858792;
+}
+
+.mainSec > ul > li > i {
+  /* border: 2px solid yellow; */
+  padding-right: 15px;
+  font-size: 10px;
+}
+

@@ -1,0 +1,101 @@
+.mainSec {
+  /* border: 2px solid red; */
+  border-radius: 5px;
+  font-family: "Poppins", sans-serif;
+
+  width: 600px;
+  background-color: #212428;
+
+  box-shadow: 10px 10px 19px #1c1e22, -10px -10px 19px #262a2e;
+
+  padding: 30px;
+  color: #d3e1f5;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+
+  /* --------------------------- */
+}
+.mainSec:hover {
+   /* Change background on hover */
+   background: linear-gradient(to right bottom, #212428, #16181c);
+  color: white; /* Change text color to white */
+}
+/* Ensure all text inside changes to white */
+
+.mainSec:hover .head > h1,
+.mainSec:hover .clgname > a,
+/* .mainSec:hover .clgname > p, */
+
+.mainSec:hover span,
+.mainSec:hover > p {
+  color: white;
+}
+
+.head {
+  /* border: 2px solid red; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.percentage {
+  /* border: 2px solid red; */
+
+  background-color: linear-gradient(145deg, #1e2024, #23272b);
+  box-shadow: 10px 10px 19px #1c1e22, -10px -10px 19px #262a2e;
+  border-radius: 6px;
+
+  padding: 10px;
+}
+.percentage > p {
+  font-size: 15px;
+  color: #ff014f;
+}
+
+.head > h1 {
+  letter-spacing: 0.5px;
+
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+}
+.clgname {
+  /* border: 2px solid red; */
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.clgname > a {
+  font-size: 25px;
+  text-decoration: none;
+  color: #c4cfde;
+  letter-spacing: 1px;
+}
+.clgname > p {
+  font-size: 14xpx;
+  color: #7c838e;
+  letter-spacing: 1px;
+  line-height: 1.5;
+}
+.session {
+  /* border: 2px solid red; */
+  text-align: end;
+  font-weight: bold;
+  font-size: 14px;
+}
+span {
+  border: 1px solid #1e2125;
+}
+
+.mainSec > p {
+  /* font-size: 15px; */
+  font-weight: normal;
+  letter-spacing: 1px;
+  /* background-color: #ff014f; */
+  line-height: 1.5;
+  font-weight: 300;
+
+  font-size: 14px;
+  color: #878e99;
+  line-height: 1.6;
+}

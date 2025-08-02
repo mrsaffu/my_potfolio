@@ -1,0 +1,231 @@
+.mainCont {
+  /* border: 2px solid red; */
+  /* min-height: 110vh; */
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  color: white;
+
+  /* background-color: #252734; */
+  background-color: #212428;
+  padding: 130px 90px 100px 90px;
+  gap: 20px;
+  /* font-family:  "Poppins", sans-serif; */
+}
+
+.titleCont {
+  /* border: 2px solid red; */
+
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  flex-direction: column;
+
+  /* height: 500px; */
+  gap: 28px;
+}
+.titleCont > h2 {
+  /* border: 2px solid red; */
+  font-size: 4em;
+
+  font-family: Poppins, sans-serif;
+}
+/* -------------- toggle words  */
+
+.role {
+  /* border: 2px solid red; */
+  transition: opacity 0.5s ease-in-out;
+}
+
+.cursor {
+  /* border: 2px solid red; */
+  display: inline-block;
+  width: 5px;
+  height: 55px;
+  background-color: #686a6e;
+
+  margin-left: 10px;
+  /* animation: blink 0.5s infinite; */
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.titleCont > p {
+  /* border: 2px solid red; */
+  width: 80%;
+  font-size: 16px;
+  /* width: 400px; */
+  font-family: Poppins, sans-serif;
+  /* color: #858792; */
+  color: #c4cfde;
+  letter-spacing: 2px;
+  line-height: 1.5;
+  /* width: 700px; */
+}
+.p {
+  font-size: 12px;
+}
+
+.reacMeButton {
+  /* border: 2px solid red; */
+
+  margin-top: 40px;
+
+  width: 90%;
+  /* height: 150px; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.card {
+  /* border: 2px solid blue; */
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 18px;
+  flex-direction: column;
+  /* padding: 20px; */
+}
+.card > p {
+  font-size: 18px;
+  font-family: Poppins, sans-serif;
+  /* color: #858792; */
+  color: #c4cfde;
+  letter-spacing: 2px;
+}
+.box {
+  /* border: 2px solid red; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  gap: 30px;
+}
+.imgCont {
+  /* border: 2px solid red; */
+
+  height: 65vh;
+  width: 58vh;
+  background: #202327;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.imgCont img {
+  /* border: 5px solid  #202327; */
+  /* border: none; */
+  height:82vh;
+  width: 60vw;
+  /* padding: 10px; */
+}
+
+/*  ----------------------- service (2nd) section ------------ */
+
+.ServiceSec {
+  /* border: 2px solid red; */
+  background-color: #2a2c39;
+  /* height: 100vh; */
+  color: white;
+  display: flex;
+  /* align-items: center; */
+  justify-content: center;
+  box-sizing: border-box;
+}
+.servCont {
+  /* border: 2px solid red; */
+  width: 80%;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  flex-direction: column;
+  padding: 60px 0 100px 0;
+  /* gap: 15px; */
+}
+.servCont p {
+  font-size: 18px;
+  color: #858792;
+  font-family: Poppins, sans-serif;
+  margin-top: 50px;
+}
+.servCont > h1 {
+  font-size: 4em;
+  line-height: 2.2;
+  font-family: "Cormorant Garamond", serif;
+  margin: 0 0 40px 0;
+}
+.cardCont {
+  /* border: 2px solid red; */
+
+  width: 100%;
+  height: fit-content;
+  padding: 30px;
+}
+
+/* ------------------- Skills (3rd Sec) Field start hear ---------------- */
+
+.skillSec {
+  /* border: 2px solid red; */
+  background-color: #252734;
+  /* height: 100vh; */
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  flex-direction: row;
+  padding: 40px;
+}
+.skillCont {
+  /* border: 2px solid red; */
+  width: 90%;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  box-sizing: border-box;
+  flex-direction: row;
+  gap: 20px;
+  box-sizing: border-box;
+  padding: 70px 0 100px 0;
+}
+.skillLeft {
+  /* border: 2px solid red; */
+  width: 40%;
+  height: 600px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: start;
+  flex-direction: column;
+}
+.skillLeft p {
+  font-size: 18px;
+  color: #858792;
+  font-family: Poppins, sans-serif;
+  margin: 50px 0px 30px 0px;
+}
+.skillLeft > h1 {
+  font-size: 4em;
+  line-height: 1.2;
+  font-family: "Cormorant Garamond", serif;
+  margin: 0 0 40px 0;
+}
+.skilCard {
+  /* border: 2px solid yellow; */
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-direction: column;
+  gap: 20px;
+  width: 60%;
+}
+
+/* ---------------- resume section ----------- */

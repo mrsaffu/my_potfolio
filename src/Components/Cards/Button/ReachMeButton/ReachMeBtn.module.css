@@ -1,0 +1,20 @@
+.mainSec {
+  /* border: 2px solid red; */
+  height: 70px;
+  width: 70px;
+  /* border: 2px solid red; */
+  box-shadow: 10px 10px 19px #1c1e22, -10px -10px 19px #262a2e;
+  /* background-color: #212428; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 26px;
+  background-color: linear-gradient(145deg, #1e2024, #23272b);
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+}
+.mainSec:hover {
+  background-color: #262a2e;
+  font-size: 36px;
+}

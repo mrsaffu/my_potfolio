@@ -1,0 +1,30 @@
+.mainSec {
+  /* border: 2px solid red; */
+  /* height: 80vh; */
+  width: 95%;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+  gap: 40px;
+  padding-top: 20px;
+}
+.mainSec > h1 {
+  /* font-family: "Poppins", "Montserrat", sans-serif; */
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+
+  font-size: 30px; /* Adjust as needed */
+  color: #c4cfde;
+  letter-spacing: 1px; /* Spacing for a clean look */
+}
+.eduCard {
+  width: 100%;
+  /* border: 2px solid white; */
+  display: flex;
+  justify-content: center;
+
+  flex-wrap: wrap;
+  gap: 80px;
+  /* padding: 20px; */
+}
